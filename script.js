@@ -24,3 +24,10 @@ btn.addEventListener("click", function (e) {
 function isValidNumber(value) {
   return typeof value === "number" && Number.isFinite(value) && value <= 100 && value >= 1;
 }
+container.addEventListener("mouseover", function (e) {
+  if (e.target !== container) {
+    e.target.style.backgroundColor = "black";
+    let current = Number(e.target.style.opacity)
+    e.target.style.opacity = current + 0.1;
+  }
+});

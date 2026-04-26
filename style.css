@@ -29,13 +29,15 @@ button:hover{
 
 #container{
   width: 80%;
-  height: 85vh;
+  height: calc(85vh - 30px);
   background-color: #F3F4F6;
   margin: auto;
   display: flex;
   flex-wrap: wrap;
+  margin-bottom: 30px;
 }
 
 #container div{
-  border: 1px solid white;
+
+  /* border: 1px solid white; */
 }
