@@ -1,0 +1,41 @@
+*{
+  padding:0; 
+  margin: 0;
+  box-sizing: border-box;
+}
+
+.control{
+  height: 15vh;
+  margin: auto;
+  width: 80%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+button, input{
+  outline: none;
+  border: 1px solid rgb(99, 55, 50);
+  padding: 3px 5px;
+  border-radius: 5px;
+  background-color: white;
+}
+
+button:hover{
+  background-color: #F3F4F6;
+  cursor: pointer;
+}
+
+#container{
+  width: 80%;
+  height: 85vh;
+  background-color: #F3F4F6;
+  margin: auto;
+  display: flex;
+  flex-wrap: wrap;
+}
+
+#container div{
+  border: 1px solid white;
+}
